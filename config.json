@@ -1,0 +1,10 @@
+{
+    "api_key": "填自己的api",
+    "save_dir": "./outputs",
+    "default_size": "1328*1328",
+    "auto_save": true,
+    "window_geometry": {
+        "width": 1200,
+        "height": 800
+    }
+}
